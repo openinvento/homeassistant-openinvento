@@ -22,7 +22,7 @@ instances to Home Assistant using the OpenInvento REST API.
 
 OpenInvento is not available in the default Home Assistant Marketplace catalog yet. Add this repository to your marketplace (HACS) using the button below:
 
-[![Add to Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=openinvento&repository=homeassistant-openinvento&category=integration)
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=openinvento&repository=homeassistant-openinvento&category=integration)
 
 Alternatively, add it manually:
 
@@ -41,6 +41,12 @@ Copy the `custom_components/openinvento` directory into the
 restart Home Assistant.
 
 ## Configuration
+
+After installation and a restart, start the setup using the button below:
+
+[![Open your Home Assistant instance and start setting up OpenInvento.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=openinvento)
+
+Alternatively, set it up manually:
 
 1. Open **Settings → Devices & services**.
 2. Select **Add integration**.
